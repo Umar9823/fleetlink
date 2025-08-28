@@ -169,7 +169,7 @@ cd fleetlink
 ``` bash
 cd backend
 npm install
-npm start
+node src/server.js
 ```
 
 ### 3️⃣ Frontend Setup
@@ -177,15 +177,7 @@ npm start
 ``` bash
 cd frontend
 npm install
-npm start
+npm run dev
 ```
 
-------------------------------------------------------------------------
 
-## 📜 License
-
-This project is licensed under the **MIT License**.
-
-------------------------------------------------------------------------
-
-👨‍💻 Built with ❤️ for logistics management.
